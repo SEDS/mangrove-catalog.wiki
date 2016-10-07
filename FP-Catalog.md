@@ -3,6 +3,7 @@ This page catalogues the false positive structures we have identified while runn
 **List of abbreviations:**
 
 * FP: false positive
+* TP: true positive
 * SCA: static code analysis
 * CWE: Common Weakness Enumeration ([cwe.mitre.org](https://cwe.mitre.org/))
 
