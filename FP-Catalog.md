@@ -1,4 +1,4 @@
-This page catalogues the false positive structures we have identified while running static code analysis tools over the Juliet Test Suite v 1.2. We have not finished running these tools over all of Juliet, so this catalogue may grow and its hierarchy may change.
+This page catalogues the false positive structures we have identified while running static code analysis tools over the Juliet Test Suite v 1.2. We have not finished running these tools over all of Juliet, so this catalogue may grow and its hierarchy may change. Static code analysis tool names are replaced with "Static Code Analysis Tool" to achieve anonymity.
 
 **List of abbreviations:**
 
@@ -6,12 +6,6 @@ This page catalogues the false positive structures we have identified while runn
 * TP: true positive
 * SCA: static code analysis
 * CWE: Common Weakness Enumeration ([cwe.mitre.org](https://cwe.mitre.org/))
-
-**Current toolset:**
-
-* Static Code Analysis Tool
-* Static Code Analysis Tool
-* Static Code Analysis Tool
 
 The pages in the catalogue include links to reduced code examples from the [code repository](https://github.com/SEDS/mangrove-catalogue/tree/master). These code samples are derived from the Juliet Test Suite unless otherwise noted.
 
