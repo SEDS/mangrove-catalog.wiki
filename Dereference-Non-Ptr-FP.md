@@ -10,4 +10,4 @@
 
 **Flow variants:** 32, 66, 74
 
-**Code sample:** [dereference-non-ptr.c](../tree/master/false-positive-catalog/lack-of-specificity/dereference-non-ptr/dereference-non-ptr.c)
+**Code sample:** [dereference-non-ptr.c](../tree/master/lack-of-specificity/dereference-non-ptr/dereference-non-ptr.c)

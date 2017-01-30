@@ -20,8 +20,8 @@ There are several variations of this structure, depending on the type of allocat
 
 Code sample | Allocator | Use | Warning
 --- | --- | --- | ---
-[no-alloc-check_malloc.c](../tree/master/false-positive-catalog/no-alloc-check/no-alloc-check_malloc.c) | `malloc()` | `free()` | Null pointer dereference
-[no-alloc-check_fopen.c](../tree/master/false-positive-catalog/no-alloc-check/no-alloc-check_fopen.c) | `fopen()` | `fclose()` | Null pointer dereference
-[no-alloc-check_freopen.c](../tree/master/false-positive-catalog/no-alloc-check/no-alloc-check_freopen.c) | `freopen()` | `fclose()` | Null pointer dereference
-[no-alloc-check_open.c](../tree/master/false-positive-catalog/no-alloc-check/no-alloc-check_open.c) | `open()` | `close()` | Negative file descriptor
+[no-alloc-check_malloc.c](../tree/master/no-alloc-check/no-alloc-check_malloc.c) | `malloc()` | `free()` | Null pointer dereference
+[no-alloc-check_fopen.c](../tree/master/no-alloc-check/no-alloc-check_fopen.c) | `fopen()` | `fclose()` | Null pointer dereference
+[no-alloc-check_freopen.c](../tree/master/no-alloc-check/no-alloc-check_freopen.c) | `freopen()` | `fclose()` | Null pointer dereference
+[no-alloc-check_open.c](../tree/master/no-alloc-check/no-alloc-check_open.c) | `open()` | `close()` | Negative file descriptor
 

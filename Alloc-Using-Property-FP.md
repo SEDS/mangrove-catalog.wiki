@@ -11,8 +11,8 @@
 **Flow variants:** 83, 84
 
 **Code sample:**
-* [alloc-using-property.cpp](../tree/master/false-positive-catalog/alloc-using-property/alloc-using-property.cpp) - implementation
-* [alloc-using-property.h](../tree/master/false-positive-catalog/alloc-using-property/alloc-using-property.h) - header
+* [alloc-using-property.cpp](../tree/master/alloc-using-property/alloc-using-property.cpp) - implementation
+* [alloc-using-property.h](../tree/master/alloc-using-property/alloc-using-property.h) - header
 
 
 ### Changes
@@ -28,8 +28,8 @@ Tool A | no FP
 
 #### Change 1: Property is set in function that performs allocation.
 
-* [alloc-using-property_01.cpp](../tree/master/false-positive-catalog/alloc-using-property/alloc-using-property_01.cpp)
-* [alloc-using-property_01.h](../tree/master/false-positive-catalog/alloc-using-property/alloc-using-property_01.h)
+* [alloc-using-property_01.cpp](../tree/master/alloc-using-property/alloc-using-property_01.cpp)
+* [alloc-using-property_01.h](../tree/master/alloc-using-property/alloc-using-property_01.h)
 
 SCA tool | Outcome of change
 --- | ---

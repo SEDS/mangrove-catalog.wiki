@@ -23,4 +23,4 @@ CWE | Potential instances | Frequency\*
 
 **Tools:** Tool A
 
-**Code sample:** [subscope-leak.cpp](../tree/master/false-positive-catalog/subscope-leak/subscope-leak.cpp)
+**Code sample:** [subscope-leak.cpp](../tree/master/subscope-leak/subscope-leak.cpp)

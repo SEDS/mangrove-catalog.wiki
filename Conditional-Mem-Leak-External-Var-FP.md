@@ -10,4 +10,4 @@
 
 **Flow variants:** 9, 13
 
-**Code sample:** [conditional-mem-leak-external-var.c](../tree/master/false-positive-catalog/conditional-mem-leak-external-var/conditional-mem-leak-external-var.c)
+**Code sample:** [conditional-mem-leak-external-var.c](../tree/master/conditional-mem-leak-external-var/conditional-mem-leak-external-var.c)

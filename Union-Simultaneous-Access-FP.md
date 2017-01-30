@@ -10,4 +10,4 @@
 
 **Flow variants:** 34
 
-**Code sample:** [union-simultaneous-access.cpp](../tree/master/false-positive-catalog/union-simultaneous-access/union-simultaneous-access.cpp)
+**Code sample:** [union-simultaneous-access.cpp](../tree/master/union-simultaneous-access/union-simultaneous-access.cpp)

@@ -10,4 +10,4 @@
 
 **Flow variants:** 11
 
-**Code sample:** [conditional-mem-leak-external-function.cpp](../tree/master/false-positive-catalog/conditional-mem-leak-external-function/conditional-mem-leak-external-function.cpp)
+**Code sample:** [conditional-mem-leak-external-function.cpp](../tree/master/conditional-mem-leak-external-function/conditional-mem-leak-external-function.cpp)

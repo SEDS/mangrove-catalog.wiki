@@ -26,4 +26,4 @@ CWE | Potential instances | Frequency (95% confidence)
 
 **Flow variants:** 5, 7, 10, 14 (specific to these flow variants)
 
-**Code sample:** [conditional-mem-leak.c](../tree/master/false-positive-catalog/conditional-mem-leak/conditional-mem-leak.c)
+**Code sample:** [conditional-mem-leak.c](../tree/master/conditional-mem-leak/conditional-mem-leak.c)

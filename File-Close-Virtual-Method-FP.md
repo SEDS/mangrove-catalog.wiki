@@ -16,9 +16,9 @@
 
 **Code sample:**
 
-* [client.cpp](../tree/master/false-positive-catalog/file-close-virtual-method/open/client.cpp) - opens the file
-* [FileCloser.h](../tree/master/false-positive-catalog/file-close-virtual-method/open/FileCloser.h) - header file for class that closes file
-* [FileCloser.cpp](../tree/master/false-positive-catalog/file-close-virtual-method/open/FileCloser.cpp) - implementation file for class that closes file
+* [client.cpp](../tree/master/file-close-virtual-method/open/client.cpp) - opens the file
+* [FileCloser.h](../tree/master/file-close-virtual-method/open/FileCloser.h) - header file for class that closes file
+* [FileCloser.cpp](../tree/master/file-close-virtual-method/open/FileCloser.cpp) - implementation file for class that closes file
 
 ## Full Description
 

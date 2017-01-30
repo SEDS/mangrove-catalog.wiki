@@ -11,9 +11,9 @@
 **Tools:** Tool C
 
 **Code sample:** 
-* [String_Base.cpp](../tree/master/false-positive-catalog/conditional-invariant/String_Base.cpp) - source code where the FP resides
-* [String_Base.h](../tree/master/false-positive-catalog/conditional-invariant/String_Base.h) - header file
-* [client.cpp](../tree/master/false-positive-catalog/conditional-invariant/client.cpp) - caller program with `main()`
+* [String_Base.cpp](../tree/master/conditional-invariant/String_Base.cpp) - source code where the FP resides
+* [String_Base.h](../tree/master/conditional-invariant/String_Base.h) - header file
+* [client.cpp](../tree/master/conditional-invariant/client.cpp) - caller program with `main()`
 
 **Note:** There are two independent reasons we consider this structure to be a FP.
 
@@ -24,7 +24,7 @@
 ### Changes
 
 
-#### [Original (reduced code)](../tree/master/false-positive-catalog/conditional-invariant/String_Base.cpp)
+#### [Original (reduced code)](../tree/master/conditional-invariant/String_Base.cpp)
 
 SCA tool | Tool result
 --- | ---
@@ -33,7 +33,7 @@ Tool B | no FP
 Tool A | no FP
 
 
-#### [Change 1: Tighten inequality check](../tree/master/false-positive-catalog/conditional-invariant/String_Base_01.cpp)
+#### [Change 1: Tighten inequality check](../tree/master/conditional-invariant/String_Base_01.cpp)
 
 This change causes the condition to less likely be satisfied, yet Tool C can now (correctly) reason that it *will* be satisfied. In this example, it becomes clear that Tool C actually does take into account the value of the other property initialized in the constructor. The extra variable in the inequality seemed to confuse Tool C.
 

@@ -12,12 +12,12 @@
 
 **Flow variants:** 2, 3, 4, 5, 6, 9, 10, 13, 14, 15, 18, 42, 44, 62, 66, 67, 74, 81, 82, 83, 84,... probably others (not specific to any flow variant)
 
-**Code sample:** [clear-list.cpp](../tree/master/false-positive-catalog/clear-list/clear-list.cpp)
+**Code sample:** [clear-list.cpp](../tree/master/clear-list/clear-list.cpp)
 
 
 ### Changes
 
-#### [Original](../tree/master/false-positive-catalog/clear-list/clear-list.cpp)
+#### [Original](../tree/master/clear-list/clear-list.cpp)
 
 SCA tool | Outcome of change
 --- | ---
@@ -26,7 +26,7 @@ Tool B | no FP
 Tool A | no FP
 
 
-#### [Change 1: No function call to clear the list](../tree/master/false-positive-catalog/clear-list/clear-list_01.cpp)
+#### [Change 1: No function call to clear the list](../tree/master/clear-list/clear-list_01.cpp)
 
 SCA tool | Outcome of change
 --- | ---

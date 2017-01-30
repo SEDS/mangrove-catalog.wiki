@@ -16,7 +16,7 @@
 
 **Note:** Even though it may be helpful for a SCA tool to flag this warning as a *possibility*, it is flagged here as a definite error (that the variable will *always* be uninitialized) and assigned a high severity in Tool C.
 
-**Code sample:** [sscanf-uninit-var.c](../tree/master/false-positive-catalog/sscanf-uninit-var/sscanf-uninit-var.c) - decimal integer data type example (simplified example from [TutorialsPoint.com](http://www.tutorialspoint.com/c_standard_library/c_function_sscanf.htm))
+**Code sample:** [sscanf-uninit-var.c](../tree/master/sscanf-uninit-var/sscanf-uninit-var.c) - decimal integer data type example (simplified example from [TutorialsPoint.com](http://www.tutorialspoint.com/c_standard_library/c_function_sscanf.htm))
 
 ### Other Examples
 

@@ -10,4 +10,4 @@
 
 **Flow variants:** 9, 13
 
-**Code sample:** [conditional-uninit-var-external-var.cpp](../tree/master/false-positive-catalog/conditional-uninit-var-external-var/conditional-uninit-var-external-var.cpp)
+**Code sample:** [conditional-uninit-var-external-var.cpp](../tree/master/conditional-uninit-var-external-var/conditional-uninit-var-external-var.cpp)

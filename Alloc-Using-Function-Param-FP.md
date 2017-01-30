@@ -11,8 +11,8 @@
 **Flow variants:** 41, 44, 51, 52, 53, 54, 63, 64, 65, 66, 67, 72, 73, 74, 81, 82 (variants 81 and 82 involve virtual methods)
 
 **Code sample:**
-* [alloc-using-function-param_a.cpp](../tree/master/false-positive-catalog/alloc-using-function-param/alloc-using-function-param_a.cpp) - main() function
-* [alloc-using-function-param_b.cpp](../tree/master/false-positive-catalog/alloc-using-function-param/alloc-using-function-param_b.cpp) - function that allocates memory
+* [alloc-using-function-param_a.cpp](../tree/master/alloc-using-function-param/alloc-using-function-param_a.cpp) - main() function
+* [alloc-using-function-param_b.cpp](../tree/master/alloc-using-function-param/alloc-using-function-param_b.cpp) - function that allocates memory
 
 
 ### Changes
@@ -28,7 +28,7 @@ Tool A | no FP
 
 #### Change 1: Main() in same function
 
-* [alloc-using-function-param_01.cpp](../tree/master/false-positive-catalog/alloc-using-function-param/alloc-using-function-param_01.cpp) - both functions combined in one file
+* [alloc-using-function-param_01.cpp](../tree/master/alloc-using-function-param/alloc-using-function-param_01.cpp) - both functions combined in one file
 
 It makes no difference whether the two functions are in the same file or in different files.
 
@@ -41,8 +41,8 @@ Tool A | no FP
 
 #### Change 2: Size is set in function that allocates memory
 
-* [alloc-using-function-param_02_a.cpp](../tree/master/false-positive-catalog/alloc-using-function-param/alloc-using-function-param_02_a.cpp) - main() function
-* [alloc-using-function-param_02_b.cpp](../tree/master/false-positive-catalog/alloc-using-function-param/alloc-using-function-param_02_b.cpp) - function that allocates memory
+* [alloc-using-function-param_02_a.cpp](../tree/master/alloc-using-function-param/alloc-using-function-param_02_a.cpp) - main() function
+* [alloc-using-function-param_02_b.cpp](../tree/master/alloc-using-function-param/alloc-using-function-param_02_b.cpp) - function that allocates memory
 
 SCA tool | Outcome of change
 --- | ---

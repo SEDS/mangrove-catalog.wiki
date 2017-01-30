@@ -12,11 +12,11 @@
 
 **Flow variants:** 33
 
-**Code sample:** [ref-ptr-read.cpp](../tree/master/false-positive-catalog/ref-ptr-read/ref-ptr-read.cpp)
+**Code sample:** [ref-ptr-read.cpp](../tree/master/ref-ptr-read/ref-ptr-read.cpp)
 
 ### Changes
 
-#### [Original](../tree/master/false-positive-catalog/ref-ptr-read/ref-ptr-read.cpp)
+#### [Original](../tree/master/ref-ptr-read/ref-ptr-read.cpp)
 
 SCA tool | Outcome of change
 --- | ---
@@ -25,7 +25,7 @@ Tool B | FP
 Tool A | no FP
 
 
-#### [Change 1: Integer data allocated on stack](../tree/master/false-positive-catalog/ref-ptr-read/ref-ptr-read_01.cpp)
+#### [Change 1: Integer data allocated on stack](../tree/master/ref-ptr-read/ref-ptr-read_01.cpp)
 
 SCA tool | Outcome of change
 --- | ---
@@ -34,7 +34,7 @@ Tool B | FP
 Tool A | ***FP***
 
 
-#### [Change 2: Integer data allocated on heap](../tree/master/false-positive-catalog/ref-ptr-read/ref-ptr-read_02.cpp)
+#### [Change 2: Integer data allocated on heap](../tree/master/ref-ptr-read/ref-ptr-read_02.cpp)
 
 SCA tool | Outcome of change
 --- | ---

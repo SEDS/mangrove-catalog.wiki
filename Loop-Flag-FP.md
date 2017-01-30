@@ -10,6 +10,6 @@
 
 **Tools:** Tool C
 
-**Minimized code sample:** [loop-flag.cpp](../tree/master/false-positive-catalog/loop-flag/loop-flag.cpp). (Note the *two* FP warnings.) This is a minimized code snippet taken from one of my course projects (see original code below).
+**Minimized code sample:** [loop-flag.cpp](../tree/master/loop-flag/loop-flag.cpp). (Note the *two* FP warnings.) This is a minimized code snippet taken from one of my course projects (see original code below).
 
-**Original code:** [loop-flag-original.cpp](../tree/master/false-positive-catalog/loop-flag/loop-flag-original.cpp)
+**Original code:** [loop-flag-original.cpp](../tree/master/loop-flag/loop-flag-original.cpp)

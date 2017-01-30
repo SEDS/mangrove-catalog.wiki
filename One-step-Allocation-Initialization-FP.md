@@ -10,4 +10,4 @@
 
 **Note:** We tested the structure with the following primitive data types: int, short int, char, float. All data types produced FPs.
 
-**Code sample:** [one-step-allocation-initialization.cpp](../tree/master/false-positive-catalog/one-step-allocation-initialization/one-step-allocation-initialization.cpp)
+**Code sample:** [one-step-allocation-initialization.cpp](../tree/master/one-step-allocation-initialization/one-step-allocation-initialization.cpp)

@@ -26,4 +26,4 @@ CWE | Potential instances | Frequency (95% confidence)
 
 **Flow variants:** 5, 7, 10, 14 (specific to these flow variants)
 
-**Code sample:** [conditional-uninit-var.c](../tree/master/false-positive-catalog/conditional-uninit-var/conditional-uninit-var.c)
+**Code sample:** [conditional-uninit-var.c](../tree/master/conditional-uninit-var/conditional-uninit-var.c)

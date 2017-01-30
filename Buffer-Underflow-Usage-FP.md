@@ -10,7 +10,7 @@ is less than *L* - 1 in length.
 
 **CWEs:** 127, 134, 190, 194, 195, 197, 226, 367, 369, 400, 517, 617, ...
 
-**Code sample:** [buffer-underflow-usage.c](../tree/master/false-positive-catalog/buffer-underflow-usage/buffer-underflow-usage.c)
+**Code sample:** [buffer-underflow-usage.c](../tree/master/buffer-underflow-usage/buffer-underflow-usage.c)
 
 
 ### Changes
@@ -24,7 +24,7 @@ Tool B | no FP
 Tool A | FP
 
 
-#### [Change 1: Increase the length of the buffer's initial value to *L* - 1](../tree/master/false-positive-catalog/buffer-underflow-usage/buffer-underflow-usage_01.c)
+#### [Change 1: Increase the length of the buffer's initial value to *L* - 1](../tree/master/buffer-underflow-usage/buffer-underflow-usage_01.c)
 
 SCA tool | Outcome of change
 --- | ---

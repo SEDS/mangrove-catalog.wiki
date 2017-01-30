@@ -10,4 +10,4 @@
 
 **Flow variants:** widespread (18 different variants)
 
-**Code sample:** [garbage-pointer-scaling.c](../tree/master/false-positive-catalog/lack-of-specificity/garbage-pointer-scaling/garbage-pointer-scaling.c)
+**Code sample:** [garbage-pointer-scaling.c](../tree/master/lack-of-specificity/garbage-pointer-scaling/garbage-pointer-scaling.c)

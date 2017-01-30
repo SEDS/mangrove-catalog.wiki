@@ -8,6 +8,6 @@
 
 **CWEs:** 590, 843
 
-**Flow variants:** 11 (also 8 for Tool A-only variant--function is defined locally, as done [here](../tree/master/false-positive-catalog/conditional-null-ptr-external-function/conditional-null-ptr-external-function_01.c))
+**Flow variants:** 11 (also 8 for Tool A-only variant--function is defined locally, as done [here](../tree/master/conditional-null-ptr-external-function/conditional-null-ptr-external-function_01.c))
 
-**Code sample:** [conditional-null-ptr-external-function.c](../tree/master/false-positive-catalog/conditional-null-ptr-external-function/conditional-null-ptr-external-function.c)
+**Code sample:** [conditional-null-ptr-external-function.c](../tree/master/conditional-null-ptr-external-function/conditional-null-ptr-external-function.c)

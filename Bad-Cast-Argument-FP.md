@@ -10,12 +10,12 @@
 
 **Flow variants:** widespread (23 different variants)
 
-**Code sample:** [bad-cast-argument.cpp](../tree/master/false-positive-catalog/lack-of-specificity/bad-cast-argument/bad-cast-argument.cpp)
+**Code sample:** [bad-cast-argument.cpp](../tree/master/lack-of-specificity/bad-cast-argument/bad-cast-argument.cpp)
 
 
 ### Changes
 
-#### [Original](../tree/master/false-positive-catalog/lack-of-specificity/bad-cast-argument/bad-cast-argument.cpp)
+#### [Original](../tree/master/lack-of-specificity/bad-cast-argument/bad-cast-argument.cpp)
 
 SCA tool | Outcome of change
 --- | ---
@@ -24,7 +24,7 @@ Tool B | FP
 Tool A | no FP
 
 
-#### [Change 1: Corrected the bad cast](../tree/master/false-positive-catalog/lack-of-specificity/bad-cast-argument/bad-cast-argument_01.cpp)
+#### [Change 1: Corrected the bad cast](../tree/master/lack-of-specificity/bad-cast-argument/bad-cast-argument_01.cpp)
 
 Change: Corrected bad cast by changing the object to be casted to the correct type.
 
@@ -35,7 +35,7 @@ Tool B | ***no FP***
 Tool A | no FP
 
 
-#### [Change 2: Assigned result of cast to variable](../tree/master/false-positive-catalog/lack-of-specificity/bad-cast-argument/bad-cast-argument_02.cpp)
+#### [Change 2: Assigned result of cast to variable](../tree/master/lack-of-specificity/bad-cast-argument/bad-cast-argument_02.cpp)
 
 **Strangely, in this change, Tool A flags an unrelated "unused value" FP.**
 

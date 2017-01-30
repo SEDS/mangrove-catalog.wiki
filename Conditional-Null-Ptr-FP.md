@@ -27,4 +27,4 @@ CWE | Potential instances | Frequency (95% confidence)
 
 **Example application:** [conditional-null-ptr_application](https://github.com/SEDS/mangrove-catalog/tree/master/conditional-null-ptr_application)
 
-**Code sample:** [conditional-null-ptr.c](../tree/master/false-positive-catalog/conditional-null-ptr/conditional-null-ptr.c)
+**Code sample:** [conditional-null-ptr.c](../tree/master/conditional-null-ptr/conditional-null-ptr.c)

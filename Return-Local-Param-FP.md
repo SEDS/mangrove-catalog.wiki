@@ -38,4 +38,4 @@ CWE | Potential instances | Frequency (95% confidence)
 
 **Flow variants:** 21, 42
 
-**Code sample:** [return-local-param.c](../tree/master/false-positive-catalog/return-local-param/return-local-param.c)
+**Code sample:** [return-local-param.c](../tree/master/return-local-param/return-local-param.c)

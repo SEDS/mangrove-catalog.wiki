@@ -12,4 +12,4 @@
 
 **Flow variants:** 7, 14
 
-**Code sample:** [intermediate-function-call.c](../tree/master/false-positive-catalog/intermediate-function-call/intermediate-function-call.c)
+**Code sample:** [intermediate-function-call.c](../tree/master/intermediate-function-call/intermediate-function-call.c)
