@@ -1,4 +1,4 @@
-*[[FP Catalog Root|FP Catalog]] > [[Predictable Conditional|Predictable Conditional FP]] > Externally Defined Symbols*
+*[[FP Catalog Root|Home]] > [[Predictable Conditional|Predictable Conditional FP]] > Externally Defined Symbols*
 
 **Common structure:** Externally defined symbols used in conditionals that the SCA tool cannot reason with. These symbols are defined in a file outside the test case (in the Juliet test case support).
 

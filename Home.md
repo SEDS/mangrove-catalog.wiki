@@ -1,13 +1,12 @@
-This page catalogues the false positive structures we have identified while running static code analysis tools over the Juliet Test Suite v 1.2. We have not finished running these tools over all of Juliet, so this catalogue may grow and its hierarchy may change. Static code analysis tool names are replaced with "Static Code Analysis Tool" to achieve anonymity.
+This page catalogs the false positive structures we have identified while running static code analysis tools over the Juliet Test Suite v 1.2. We have not finished running these tools over all of Juliet, so this catalog may grow and its hierarchy may change.
 
-**List of abbreviations:**
+**Current toolset:**
 
-* FP: false positive
-* TP: true positive
-* SCA: static code analysis
-* CWE: Common Weakness Enumeration ([cwe.mitre.org](https://cwe.mitre.org/))
+* Tool C
+* Tool B
+* Tool A
 
-The pages in the catalogue include links to reduced code examples from the [code repository](https://github.com/SEDS/mangrove-catalogue/tree/master). These code samples are derived from the Juliet Test Suite unless otherwise noted.
+The pages in the catalog include links to reduced code examples from the [code repository](https://github.com/SEDS/mangrove-catalog/tree/master). These code samples are derived from the Juliet Test Suite unless otherwise noted.
 
 ### FP Patterns
 
@@ -26,7 +25,7 @@ The pages in the catalogue include links to reduced code examples from the [code
 * [[Loop flag|Loop Flag FP]]\*
 * [[Array resize|Array Resize FP]]
 * [[Array input conditional|Array Input Conditional FP]]
-* [[Conditional invariant|Conditional Invariant FP]]
+* [[Conditional invariant|Conditional Invariant FP]]\*
 * [[One-step allocation initialization|One step Allocation Initialization FP]]\*
 * [[Lack of specificity|Lack of Specificity FP]] - true positives with error messages that are misleading, slightly incorrect, or lacking specific details to easily locate the problem.
 
@@ -38,15 +37,13 @@ We are not sure how to characterize the following structures:
 
 ### Visual Hierarchy
 
-![FP Hierarchy Graph](https://github.com/SEDS/mangrove-catalogue/blob/master/fp-graph.png)
-
-[Node coloring removed to achieve tool anonymity.]
+![FP Hierarchy Graph](https://github.com/SEDS/mangrove-catalog/blob/master/fp-graph.png)
 
 \*Nodes with asterisks indicate that we came across these FP patterns on our own (not through Juliet).
 
 ### Key
 
-Here is a description of the fields commonly found throughout the FP catalogue.
+Here is a description of the fields commonly found throughout the FP catalog.
 
 **Warning** = false warning from the static code analysis tool (a condensed warning is used on the wiki -- see the code examples for verbatim warning messages).
 

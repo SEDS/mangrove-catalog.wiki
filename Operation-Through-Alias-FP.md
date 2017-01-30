@@ -1,4 +1,4 @@
-*[[FP Catalog Root|FP Catalog]] > Operation Through Alias*
+*[[FP Catalog Root|Home]] > Operation Through Alias*
 
 **Common structure:** Some kind of operation is performed on a resource through an alias.
 

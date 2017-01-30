@@ -1,4 +1,4 @@
-*[[FP Catalog Root|FP Catalog]] > [[Predictable Conditional|Predictable Conditional FP]] > [[Externally Defined Symbols|Externally Defined Symbols FP]] > Externally Defined Variables*
+*[[FP Catalog Root|Home]] > [[Predictable Conditional|Predictable Conditional FP]] > [[Externally Defined Symbols|Externally Defined Symbols FP]] > Externally Defined Variables*
 
 **Common structure:** Externally defined variables used in conditionals that the SCA tool cannot reason with.
 

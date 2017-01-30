@@ -1,4 +1,4 @@
-*[[FP Catalog Root|FP Catalog]] > [[Buffer Store|Buffer Store FP]]*
+*[[FP Catalog Root|Home]] > [[Buffer Store|Buffer Store FP]]*
 
 **Warning:** Tainted buffer access
 
@@ -6,10 +6,10 @@
 
 **Extent:** False for all input
 
-**Tools:** Static Code Analysis Tool
+**Tools:** Tool C
 
 **CWEs:** 761
 
 **Flow variants:** 4, 6, 9, 11, 13, 14, 15, 17, 18, 22, 31, 32, 33, 41, 44, 52, 53, 63, 64, 67, 68, 82... (not specific to any flow variant)
 
-**Code sample:** [buffer-store-fgets.c](../tree/master/buffer-store-fgets/buffer-store-fgets.c)
+**Code sample:** [buffer-store-fgets.c](../tree/master/false-positive-catalog/buffer-store-fgets/buffer-store-fgets.c)

@@ -1,48 +1,48 @@
-*[[FP Catalog Root|FP Catalog]] > [[Lack of Specificity|Lack of Specificity FP]]*
+*[[FP Catalog Root|Home]] > [[Lack of Specificity|Lack of Specificity FP]]*
 
-**Misleading warning:** Buffer overrun (Static Code Analysis Tool), function argument is uninitialized (Static Code Analysis Tool)
+**Misleading warning:** Buffer overrun (Tool C), function argument is uninitialized (Tool B)
 
 **Actual problem:** Attempted cast to incompatible data type
 
-**Tools:** Static Code Analysis Tool, Static Code Analysis Tool
+**Tools:** Tool C, Tool B
 
 **CWEs:** 588
 
 **Flow variants:** widespread (23 different variants)
 
-**Code sample:** [bad-cast-argument.cpp](../tree/master/lack-of-specificity/bad-cast-argument/bad-cast-argument.cpp)
+**Code sample:** [bad-cast-argument.cpp](../tree/master/false-positive-catalog/lack-of-specificity/bad-cast-argument/bad-cast-argument.cpp)
 
 
 ### Changes
 
-#### [Original](../tree/master/lack-of-specificity/bad-cast-argument/bad-cast-argument.cpp)
+#### [Original](../tree/master/false-positive-catalog/lack-of-specificity/bad-cast-argument/bad-cast-argument.cpp)
 
 SCA tool | Outcome of change
 --- | ---
-Static Code Analysis Tool | FP
-Static Code Analysis Tool | FP
-Static Code Analysis Tool | no FP
+Tool C | FP
+Tool B | FP
+Tool A | no FP
 
 
-#### [Change 1: Corrected the bad cast](../tree/master/lack-of-specificity/bad-cast-argument/bad-cast-argument_01.cpp)
+#### [Change 1: Corrected the bad cast](../tree/master/false-positive-catalog/lack-of-specificity/bad-cast-argument/bad-cast-argument_01.cpp)
 
 Change: Corrected bad cast by changing the object to be casted to the correct type.
 
 SCA tool | Outcome of change
 --- | ---
-Static Code Analysis Tool | ***no FP***
-Static Code Analysis Tool | ***no FP***
-Static Code Analysis Tool | no FP
+Tool C | ***no FP***
+Tool B | ***no FP***
+Tool A | no FP
 
 
-#### [Change 2: Assigned result of cast to variable](../tree/master/lack-of-specificity/bad-cast-argument/bad-cast-argument_02.cpp)
+#### [Change 2: Assigned result of cast to variable](../tree/master/false-positive-catalog/lack-of-specificity/bad-cast-argument/bad-cast-argument_02.cpp)
 
-**Strangely, in this change, Static Code Analysis Tool flags an unrelated "unused value" FP.**
+**Strangely, in this change, Tool A flags an unrelated "unused value" FP.**
 
 SCA tool | Outcome of change
 --- | ---
-Static Code Analysis Tool | FP
-Static Code Analysis Tool | FP*
-Static Code Analysis Tool | no FP
+Tool C | FP
+Tool B | FP*
+Tool A | no FP
 
 \*With slight variation in the warning message.

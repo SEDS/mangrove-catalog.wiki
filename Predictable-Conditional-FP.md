@@ -1,4 +1,4 @@
-*[[FP Catalog Root|FP Catalog]] > Predictable Conditional*
+*[[FP Catalog Root|Home]] > Predictable Conditional*
 
 
 **Common structure:** A conditional whose truth or falsity can always be predicted. For example, a conditional may test a global whose value is known to never change.

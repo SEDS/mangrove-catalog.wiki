@@ -1,4 +1,4 @@
-*[[FP Catalog Root|FP Catalog]]*
+*[[FP Catalog Root|Home]]*
 
 **Warning:** Use after free
 
@@ -6,38 +6,38 @@
 
 **Extent:** False only if input does not contain a 0
 
-**Tools:** Static Code Analysis Tool
+**Tools:** Tool C
 
 **CWEs:** 672
 
 **Flow variants:** 2, 3, 4, 5, 6, 9, 10, 13, 14, 15, 18, 42, 44, 62, 66, 67, 74, 81, 82, 83, 84,... probably others (not specific to any flow variant)
 
-**Code sample:** [clear-list.cpp](../tree/master/clear-list/clear-list.cpp)
+**Code sample:** [clear-list.cpp](../tree/master/false-positive-catalog/clear-list/clear-list.cpp)
 
 
 ### Changes
 
-#### [Original](../tree/master/clear-list/clear-list.cpp)
+#### [Original](../tree/master/false-positive-catalog/clear-list/clear-list.cpp)
 
 SCA tool | Outcome of change
 --- | ---
-Static Code Analysis Tool | FP
-Static Code Analysis Tool | no FP
-Static Code Analysis Tool | no FP
+Tool C | FP
+Tool B | no FP
+Tool A | no FP
 
 
-#### [Change 1: No function call to clear the list](../tree/master/clear-list/clear-list_01.cpp)
+#### [Change 1: No function call to clear the list](../tree/master/false-positive-catalog/clear-list/clear-list_01.cpp)
 
 SCA tool | Outcome of change
 --- | ---
-Static Code Analysis Tool | ***no FP***
-Static Code Analysis Tool | no FP
-Static Code Analysis Tool | no FP
+Tool C | ***no FP***
+Tool B | no FP
+Tool A | no FP
 
 
 ### Flawed Code Example
 
-The code below is a flawed version. It contains a "Use after free" error because the list is cleared before being read. Static Code Analysis Tool flags the same warning (but this time a TP). However, neither Static Code Analysis Tool nor Static Code Analysis Tool flag a warning, even though the error is rather obvious. So the fact that the FP pattern above is present for Static Code Analysis Tool and not for some open-source SCA tools is not as negative for Static Code Analysis Tool as initially thought. (In other words, it is *not* that the other tools outsmart Static Code Analysis Tool by catching the true error and avoiding the false positive.)
+The code below is a flawed version. It contains a "Use after free" error because the list is cleared before being read. Tool C flags the same warning (but this time a TP). However, neither Tool B nor Tool A flag a warning, even though the error is rather obvious. So the fact that the FP pattern above is present for Tool C and not for some open-source SCA tools is not as negative for Tool C as initially thought. (In other words, it is *not* that the other tools outsmart Tool C by catching the true error and avoiding the false positive.)
 
 
 ``` c++
@@ -57,10 +57,10 @@ int main(void)
     data.clear();
 
     // ERROR: Attempt to read an element from the list after clearing it.
-    // Static Code Analysis Tool TP: Use after free. The memory pointed to by *i was
+    // Tool C TP: Use after free. The memory pointed to by *i was
     //  freed...and is read from here.
-    // Static Code Analysis Tool TP: none
-    // Static Code Analysis Tool TP: none
+    // Tool B TP: none
+    // Tool A TP: none
     printf("data: %d\n", *i);
 
     return 0;

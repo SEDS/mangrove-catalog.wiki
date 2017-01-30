@@ -1,6 +1,6 @@
-*[[FP Catalog Root|FP Catalog]] > [[Predictable Conditional|Predictable Conditional FP]] > [[Externally Defined Symbols|Externally Defined Symbols FP]] > Externally Defined Functions*
+*[[FP Catalog Root|Home]] > [[Predictable Conditional|Predictable Conditional FP]] > [[Externally Defined Symbols|Externally Defined Symbols FP]] > Externally Defined Functions*
 
-**Common structure:** Externally defined functions used in conditionals that the SCA tool cannot reason with. Notice the resemblance of these structures to those listed in the [Predictable Conditional FP](https://github.com/SEDS/mangrove-catalogue/wiki/Predictable-Conditional-FP). The difference is that with the structures below, defining the symbols *locally* (i.e. within the test case) changes the SCA tool behavior.
+**Common structure:** Externally defined functions used in conditionals that the SCA tool cannot reason with. Notice the resemblance of these structures to those listed in the [Predictable Conditional FP](https://github.iu.edu/SEDS/mangrove/wiki/Predictable-Conditional-FP). The difference is that with the structures below, defining the symbols *locally* (i.e. within the test case) changes the SCA tool behavior.
 
 ### FP Patterns
 

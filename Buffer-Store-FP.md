@@ -1,4 +1,4 @@
-*[[FP Catalog Root|FP Catalog]] > Buffer Store*
+*[[FP Catalog Root|Home]] > Buffer Store*
 
 **Common structure:** Data is written into a buffer, and the amount written is limited by taking into account both (1) the size of the buffer and (2) the amount of space already used in the buffer. (Beyond this, exact details vary between variations.)
 

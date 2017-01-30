@@ -1,4 +1,4 @@
-*[[FP Catalog Root|FP Catalog]] > Alloc Using External Size*
+*[[FP Catalog Root|Home]] > Alloc Using External Size*
 
 **Common structure:** Memory is allocated dynamically. The size of memory allocation is determined based on a variable that is initialized outside the function that allocates memory, and the value of this size variable is somehow passed into the function. Inside the function memory is (1) allocated using the size value, (2) initialized by making use of the same size value, and (3) accessed later within the same function that initializes it.
 

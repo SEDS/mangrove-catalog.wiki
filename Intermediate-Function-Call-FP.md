@@ -1,4 +1,4 @@
-*[[FP Catalog Root|FP Catalog]] > [[Predictable Conditional|Predictable Conditional FP]] > [[Externally Defined Symbols|Externally Defined Symbols FP]]*
+*[[FP Catalog Root|Home]] > [[Predictable Conditional|Predictable Conditional FP]] > [[Externally Defined Symbols|Externally Defined Symbols FP]]*
 
 **Warning:** undefined pointer dereference (some variants may have other warnings)
 
@@ -6,10 +6,10 @@
 
 **Extent:** Low
 
-**Tools:** Static Code Analysis Tool
+**Tools:** Tool B
 
 **CWEs:** 476
 
 **Flow variants:** 7, 14
 
-**Code sample:** [intermediate-function-call.c](../tree/master/intermediate-function-call/intermediate-function-call.c)
+**Code sample:** [intermediate-function-call.c](../tree/master/false-positive-catalog/intermediate-function-call/intermediate-function-call.c)

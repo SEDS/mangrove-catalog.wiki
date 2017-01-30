@@ -1,4 +1,4 @@
-*[[FP Catalog Root|FP Catalog]]*
+*[[FP Catalog Root|Home]]*
 
 **Warning:** Uninitialized variable
 
@@ -6,7 +6,7 @@
 
 **Extent:** False for some input
 
-**Tools:** Static Code Analysis Tool
+**Tools:** Tool C
 
 **CWEs:** N/A (in Juliet test case support code)
 
@@ -14,9 +14,9 @@
 
 **Other variations:** The Juliet test case support code also contains a `swscanf()` variation of this FP (this variation reads from a wide string instead of an ordinary string).
 
-**Note:** Even though it may be helpful for a SCA tool to flag this warning as a *possibility*, it is flagged here as a definite error (that the variable will *always* be uninitialized) and assigned a high severity in Static Code Analysis Tool.
+**Note:** Even though it may be helpful for a SCA tool to flag this warning as a *possibility*, it is flagged here as a definite error (that the variable will *always* be uninitialized) and assigned a high severity in Tool C.
 
-**Code sample:** [sscanf-uninit-var.c](../tree/master/sscanf-uninit-var/sscanf-uninit-var.c) - decimal integer data type example (simplified example from [TutorialsPoint.com](http://www.tutorialspoint.com/c_standard_library/c_function_sscanf.htm))
+**Code sample:** [sscanf-uninit-var.c](../tree/master/false-positive-catalog/sscanf-uninit-var/sscanf-uninit-var.c) - decimal integer data type example (simplified example from [TutorialsPoint.com](http://www.tutorialspoint.com/c_standard_library/c_function_sscanf.htm))
 
 ### Other Examples
 
@@ -33,7 +33,7 @@ int main ()
 
   sscanf (sentence,"%s %*s %d",str,&i);
 
-  // Static Code Analysis Tool FP: Uninitialized Variable. i was not initialized.
+  // Tool C FP: Uninitialized Variable. i was not initialized.
   printf ("%s -> %d\n",str,i);
   
   return 0;
