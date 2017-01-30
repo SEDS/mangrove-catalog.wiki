@@ -2,9 +2,9 @@ This page catalogs the false positive structures we have identified while runnin
 
 **Current toolset:**
 
-* Tool C
-* Tool B
 * Tool A
+* Tool B
+* Tool C
 
 The pages in the catalog include links to reduced code examples from the [code repository](https://github.com/SEDS/mangrove-catalog/tree/master). These code samples are derived from the Juliet Test Suite unless otherwise noted.
 
