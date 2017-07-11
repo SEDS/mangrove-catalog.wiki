@@ -6,9 +6,13 @@ its hierarchy may change.
 
 **Current toolset:**
 
-* Tool A
-* Tool B
-* Tool C
+We have removed the tool names in accordance with our agreements with the tools vendors.
+
+Tool name | Tool type
+--- | ---
+Tool A | Open source
+Tool B | Open source
+Tool C | Commercial
 
 The pages in the catalog include links to reduced code examples from the
 [code repository](https://github.com/SEDS/mangrove-catalog/tree/master). 
