@@ -1,4 +1,7 @@
-This page catalogs the false positive structures we have identified while running static code analysis tools over the Juliet Test Suite v 1.2. We have not finished running these tools over all of Juliet, so this catalog may grow and its hierarchy may change.
+This page catalogs the false positive structures we have identified while
+running static code analysis tools over the Juliet test suite v 1.2. We have not
+sampled every warning from every tool, so this catalog may grow and
+its hierarchy may change.
 
 **Current toolset:**
 
@@ -6,9 +9,11 @@ This page catalogs the false positive structures we have identified while runnin
 * Tool B
 * Tool C
 
-The pages in the catalog include links to reduced code examples from the [code repository](https://github.com/SEDS/mangrove-catalog/tree/master). These code samples are derived from the Juliet Test Suite unless otherwise noted.
+The pages in the catalog include links to reduced code examples from the
+[code repository](https://github.com/SEDS/mangrove-catalog/tree/master). 
+These code samples are derived from the Juliet Test Suite unless otherwise noted.
 
-### FP Patterns
+### False Positive Pattern Hierarchy
 
 * [[Predictable conditional|Predictable Conditional FP]]
 * [[Operation through alias|Operation Through Alias FP]]
@@ -39,20 +44,36 @@ We are not sure how to characterize the following structures:
 
 ![FP Hierarchy Graph](https://github.com/SEDS/mangrove-catalog/blob/master/fp-graph.png)
 
-\*Nodes with asterisks indicate that we came across these FP patterns on our own (not through Juliet).
+### Catalog Attributes
 
-### Key
+Here is a description of the attributes commonly found throughout the false
+positive catalog. Not all patterns have each attribute.
 
-Here is a description of the fields commonly found throughout the FP catalog.
+**Warning** = False warning from the static code analysis tool (a condensed 
+warning is used on the wiki -- see the code examples for verbatim warning messages).
 
-**Warning** = false warning from the static code analysis tool (a condensed warning is used on the wiki -- see the code examples for verbatim warning messages).
+**Extent** = Description of what input(s) cause the warning to be false (e.g. 
+warning false for *all* input? Only some inputs?)
 
-**Extent** = description of what input(s) cause the warning to be false (e.g. warning false for *all* input? Only some inputs?)
+**Tools** = List of static code analysis tools that generate this false positive pattern.
 
-**Tools** = static code analysis tools where this warning appears.
+**Frequency** = The number of occurrences of the false positive pattern in the
+Juliet test suite. Since we performed sampling for some high-frequency patterns
+and did not exhaustively check all warnings, this number is the 95% confidence
+lower bound (*e.g.*, if the frequency is *x*, we are 95% sure that there are at
+least *x* number of instances of this false positive pattern in the Juliet test
+suite).
 
-**CWEs** = List of CWE numbers in Juliet where we observed this FP structure. List may end in `...` if not exhaustive (i.e. we came across other instances but did not record them at the time). We are working towards making these lists complete.
+**CWEs** = List of CWE numbers in Juliet where we observed this false positive
+structure. List may end in `...` if not exhaustive (i.e. we came across other
+instances but did not record them at the time). We are working towards making
+these lists complete.
 
-**Flow variants** = Flow variants in Juliet where this FP occurs.
+**Flow variants** = Flow variants in Juliet where this false positive occurs.
 
-**Changes** = Description and outcome of various *changes* performed on the original FP code structure, with the expectation that a change might alter the SCA tool result. The purpose of "changes" is to more closely identify what is causing the FP. Each change is numbered arbitrarily and described with a brief phrase. Each change is performed independently against the *original code*.
+**Changes** = Description and outcome of various *changes* performed on the
+original false positive code structure, with the expectation that a change might
+alter the result from the static code analysis tool. The purpose of "changes" is
+to more closely identify what is causing the false positive. Each change is
+numbered arbitrarily and described with a brief phrase. Each change is performed
+independently against the *original code*.
