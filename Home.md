@@ -4,7 +4,7 @@ running static code analysis tools over the
 We have not sampled every warning from every tool, so this catalog may grow and
 its hierarchy may change.
 
-**Current toolset:**
+## Current Toolset
 
 We have removed the tool names in accordance with our agreements with the tools vendors.
 
