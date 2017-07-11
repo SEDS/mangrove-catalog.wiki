@@ -1,6 +1,7 @@
 This page catalogs the false positive structures we have identified while
-running static code analysis tools over the Juliet test suite v 1.2. We have not
-sampled every warning from every tool, so this catalog may grow and
+running static code analysis tools over the 
+[Juliet test suite v 1.2](https://samate.nist.gov/SRD/around.php#juliet_documents). 
+We have not sampled every warning from every tool, so this catalog may grow and
 its hierarchy may change.
 
 **Current toolset:**
@@ -13,7 +14,7 @@ The pages in the catalog include links to reduced code examples from the
 [code repository](https://github.com/SEDS/mangrove-catalog/tree/master). 
 These code samples are derived from the Juliet Test Suite unless otherwise noted.
 
-### False Positive Pattern Hierarchy
+## False Positive Pattern Hierarchy
 
 * [[Predictable conditional|Predictable Conditional FP]]
 * [[Operation through alias|Operation Through Alias FP]]
@@ -40,11 +41,11 @@ We are not sure how to characterize the following structures:
 
 * [[No alloc check|No Alloc Check FP]]
 
-### Visual Hierarchy
+## Visual Hierarchy
 
 ![FP Hierarchy Graph](https://github.com/SEDS/mangrove-catalog/blob/master/fp-graph.png)
 
-### Catalog Attributes
+## Catalog Attributes
 
 Here is a description of the attributes commonly found throughout the false
 positive catalog. Not all patterns have each attribute.
