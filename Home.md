@@ -4,6 +4,10 @@ running static code analysis tools over the
 We have not sampled every warning from every tool, so this catalog may grow and
 its hierarchy may change.
 
+The pages in the catalog include links to reduced code examples from the
+[code repository](https://github.com/SEDS/mangrove-catalog/tree/master). 
+These code snippets are derived from the Juliet test suite unless otherwise noted.
+
 ## Current Toolset
 
 We have removed the tool names in accordance with our agreements with the tools vendors.
@@ -13,10 +17,6 @@ Tool name | Tool type
 Tool A | Open source
 Tool B | Open source
 Tool C | Commercial
-
-The pages in the catalog include links to reduced code examples from the
-[code repository](https://github.com/SEDS/mangrove-catalog/tree/master). 
-These code samples are derived from the Juliet Test Suite unless otherwise noted.
 
 ## False Positive Pattern Hierarchy
 
@@ -37,7 +37,7 @@ These code samples are derived from the Juliet Test Suite unless otherwise noted
 * [[Array input conditional|Array Input Conditional FP]]
 * [[Conditional invariant|Conditional Invariant FP]]\*
 * [[One-step allocation initialization|One step Allocation Initialization FP]]\*
-* [[Lack of specificity|Lack of Specificity FP]] - true positives with error messages that are misleading, slightly incorrect, or lacking specific details to easily locate the problem.
+* [[Lack of specificity|Lack of Specificity FP]] - true positives with error messages that are misleading, slightly incorrect, or lacking specific details to easily locate the problem (experimental).
 
 \*FP patterns with asterisks indicate that we came across these patterns on our own (not through Juliet).
 
