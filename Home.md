@@ -57,9 +57,6 @@ positive catalog. Not all patterns have each attribute.
 **Warning** = False warning from the static code analysis tool (a condensed 
 warning is used on the wiki -- see the code examples for verbatim warning messages).
 
-**Extent** = Description of what input(s) cause the warning to be false (e.g. 
-warning false for *all* input? Only some inputs?)
-
 **Tools** = List of static code analysis tools that generate this false positive pattern.
 
 **Frequency** = The number of occurrences of the false positive pattern in the
@@ -75,6 +72,9 @@ instances but did not record them at the time). We are working towards making
 these lists complete.
 
 **Flow variants** = Flow variants in Juliet where this false positive occurs.
+
+**Extent** = Description of what input(s) cause the warning to be false (e.g. 
+warning false for *all* input? Only some inputs?)
 
 **Changes** = Description and outcome of various *changes* performed on the
 original false positive code structure, with the expectation that a change might
