@@ -6,8 +6,14 @@
 
 **Tools:** Tool A, Tool B
 
-**CWEs:** 121, 124, 126, 127, 588 *(correction: CWE 476 not flagged for Tool A)*
+**Frequency:**
 
+Tool | Frequency
+--- | ---
+Tool A | 1,046
+Tool B | x
+
+**CWEs:** 121, 124, 126, 127, 588 *(correction: CWE 476 not flagged for Tool A)*
 
 **Tool A distribution<sup>1</sup>:**
 

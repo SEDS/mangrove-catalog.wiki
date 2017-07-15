@@ -6,6 +6,8 @@
 
 **Tools:** Tool A
 
+**Frequency:** 1,456
+
 **CWEs:** 15, 23, 36, 78, 90, 114, 121, 134, 176, 259, 319, 321, 426, 427, 606, 665
 
 **Tool A distribution<sup>1</sup>:**
@@ -39,3 +41,8 @@ CWE | Potential instances | Frequency (95% confidence)
 **Flow variants:** 21, 42
 
 **Code sample:** [return-local-param.c](../tree/master/return-local-param/return-local-param.c)
+
+**Notes:**
+* This false positive is *not* flagged when the data is allocated using `alloca`, as in this test case: `CWE121_Stack_Based_Buffer_Overflow/s06/CWE121_Stack_Based_Buffer_Overflow__CWE806_char_alloca_ncpy_21.c`.
+* This false positive is *not* flagged when the data is allocated using `malloc`.
+* This false positive is *not* flagged when the data pointer is a null pointer, as in this test case: `CWE121_Stack_Based_Buffer_Overflow/s01/CWE121_Stack_Based_Buffer_Overflow__CWE135_42.c`

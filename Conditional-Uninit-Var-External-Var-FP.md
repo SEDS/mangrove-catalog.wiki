@@ -2,7 +2,7 @@
 
 **Warning:** Uninitialized variable / undefined pointer dereference
 
-**Description:** A variable `v` is initialized in the `if` body of a conditional that tests a const variable (that evaluates to true) defined externally, and `v` is accessed later outside the `if` statement.
+**Description:** A variable `v` is initialized in the `if` body of a conditional that tests a `const` variable (that evaluates to true) defined externally, and `v` is accessed later outside the `if` statement.
 
 **Tools:** Tool A, Tool B
 

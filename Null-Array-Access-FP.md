@@ -6,6 +6,8 @@
 
 **Tools:** Tool B
 
+**Frequency:** 55
+
 **CWEs:** 761
 
 **Flow variants:** widespread (20+)

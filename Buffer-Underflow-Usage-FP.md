@@ -8,6 +8,8 @@ is less than *L* - 1 in length.
 
 **Tools:** Tool A
 
+**Frequency:** 3,685
+
 **CWEs:** 127, 134, 190, 194, 195, 197, 226, 367, 369, 400, 517, 617, ...
 
 **Code sample:** [buffer-underflow-usage.c](../tree/master/buffer-underflow-usage/buffer-underflow-usage.c)

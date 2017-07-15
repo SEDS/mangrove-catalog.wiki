@@ -1,10 +1,17 @@
 *[[FP Catalog Root|Home]] > [[Predictable Conditional|Predictable Conditional FP]]*
 
-**Warning:** Possible null pointer dereference
+**Warning:** Null pointer dereference
 
 **Description:** A null variable `v` is set to a value inside the `if` body of a conditional with a global variable that always evaluates to true, and `v` is used later.
 
 **Tools:** Tool A, Tool B
+
+**Frequency:**
+
+Tool | Frequency
+--- | ---
+Tool A | 2,007
+Tool B | 384
 
 **CWEs:** 121, 122, 124, 126, 127, 590, 843
 

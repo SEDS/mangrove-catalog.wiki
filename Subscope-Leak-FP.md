@@ -1,13 +1,15 @@
 *[[FP Catalog Root|Home]] > [[Operation Through Alias|Operation Through Alias FP]]*
 
-**Warning:** memory leak
+**Warning:** Memory leak
 
 **Description:** A pointer is allocated memory, and it is freed through a 
 different pointer of the same name in a subscope. (By *subscope*, we mean a 
-block after the memory allocation in which the variable that is allocated 
+block after the memory allocation in which the variable that has been allocated 
 memory is still visible.)
 
-**CWEs:** 122, 761
+**Tools:** Tool A
+
+**Frequency:** 68
 
 **Tool A distribution:**
 
@@ -19,8 +21,8 @@ CWE | Potential instances | Frequency\*
 
 \*We sampled all instances to obtain an exact value.
 
-**Flow variants:** 32 (specific to this flow variant)
+**CWEs:** 122, 761
 
-**Tools:** Tool A
+**Flow variants:** 32 (specific to this flow variant)
 
 **Code sample:** [subscope-leak.cpp](../tree/master/subscope-leak/subscope-leak.cpp)

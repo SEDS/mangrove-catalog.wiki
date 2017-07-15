@@ -6,7 +6,9 @@
 
 **Tools:** Tool B
 
-**CWEs:** 476 (1 instance), 590 (34 instances), 690 (36 instances), 761 (24 instances), 762 (218 instances)
+**Frequency:** 250
+
+**CWEs:** 476, 590, 690, 761, 762
 
 **Flow variants:** 34
 

@@ -6,6 +6,8 @@
 
 **Extent:** False for some input
 
+**Frequency:** 12
+
 **Tools:** Tool C
 
 **CWEs:** 761

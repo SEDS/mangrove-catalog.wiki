@@ -5,7 +5,7 @@
 
 ### FP Patterns
 
-* [[Externally defined symbols|Externally Defined Symbols FP]]
+* [[Conditional mem leak|Conditional Mem Leak FP]]
 * [[Conditional null ptr|Conditional Null Ptr FP]]
 * [[Conditional uninit var|Conditional Uninit Var FP]]
-* [[Conditional mem leak|Conditional Mem Leak FP]]
+* [[Externally defined symbols|Externally Defined Symbols FP]]

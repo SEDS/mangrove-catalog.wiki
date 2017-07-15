@@ -6,6 +6,8 @@
 
 **Tools:** Tool C
 
+**Frequency:** 192
+
 **CWEs:** 680
 
 **Flow variants:** 41, 44, 51, 52, 53, 54, 63, 64, 65, 66, 67, 72, 73, 74, 81, 82 (variants 81 and 82 involve virtual methods)

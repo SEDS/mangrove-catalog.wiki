@@ -6,8 +6,14 @@
 
 **Tools:** Tool A, Tool B
 
-**CWEs:** 122, 457, 690, 761, (correction: CWEs 476 and 762 not flagged for Tool A)
+**Frequency:**
 
+Tool | Frequency
+--- | ---
+Tool A | 269
+Tool B | x
+
+**CWEs:** 122, 457, 690, 761, (correction: CWEs 476 and 762 not flagged for Tool A)
 
 **Tool A distribution<sup>1</sup>:**
 
@@ -27,3 +33,24 @@ CWE | Potential instances | Frequency (95% confidence)
 **Flow variants:** 5, 7, 10, 14 (specific to these flow variants)
 
 **Code sample:** [conditional-mem-leak.c](../tree/master/conditional-mem-leak/conditional-mem-leak.c)
+
+### Changes
+
+#### [Original](../tree/master/conditional-mem-leak/conditional-mem-leak.c)
+
+SCA tool | Outcome of change
+--- | ---
+Tool C | no FP
+Tool B | FP
+Tool A | FP
+
+
+#### [Change 1: `const` global variable](../tree/master/conditional-mem-leak/conditional-mem-leak_01.c)
+
+Change: Made global variable `const`
+
+SCA tool | Outcome of change
+--- | ---
+Tool C | no FP
+Tool B | ***no FP***
+Tool A | ***no FP***

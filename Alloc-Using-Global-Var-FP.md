@@ -6,6 +6,8 @@
 
 **Tools:** Tool C
 
+**Frequency:** 24
+
 **CWEs:** 680
 
 **Flow variants:** 45, 68 (specific to these flow variants)

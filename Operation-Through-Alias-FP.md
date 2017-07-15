@@ -4,5 +4,5 @@
 
 ### FP Patterns
 
-* [[Subscope leak|Subscope leak FP]] - resource is deallocated
 * [[Ref ptr read|Ref ptr read FP]] - resource is read
+* [[Subscope leak|Subscope leak FP]] - resource is deallocated

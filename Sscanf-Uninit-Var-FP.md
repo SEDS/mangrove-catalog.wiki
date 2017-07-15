@@ -8,9 +8,11 @@
 
 **Tools:** Tool C
 
-**CWEs:** N/A (in Juliet test case support code)
+**Frequency:** 2
 
-**Flow variants:** N/A
+**CWEs:** N/A (flagged in Juliet test case support code)
+
+**Flow variants:** N/A (flagged in Juliet test case support code)
 
 **Other variations:** The Juliet test case support code also contains a `swscanf()` variation of this FP (this variation reads from a wide string instead of an ordinary string).
 

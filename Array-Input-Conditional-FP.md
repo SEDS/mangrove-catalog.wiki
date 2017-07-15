@@ -6,6 +6,8 @@
 
 **Extent:** False for some input (input decided by user; specifically, input string must contain `S` in order for warning to be false)
 
+**Frequency:** 19
+
 **Tools:** Tool C
 
 **CWEs:** 761

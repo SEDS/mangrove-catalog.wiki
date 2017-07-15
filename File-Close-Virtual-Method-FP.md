@@ -10,6 +10,8 @@
 
 **Tools:** Tool C
 
+**Frequency:** 2
+
 **CWEs:** 675, 773
 
 **Flow variants:** 81, 82 (specific to these flow variants). The FP pattern appears once for either flow variant in this CWE.
