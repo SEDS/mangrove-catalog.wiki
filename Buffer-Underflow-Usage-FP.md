@@ -2,9 +2,9 @@
 
 **Warning:** Buffer accessed out of bounds
 
-**Description:** A value is stored to a buffer after the buffer is initialized. 
-Let *L* be the length of the value that is stored. The buffer's initial value 
-is less than *L* - 1 in length.
+**Description:** A value is stored to a buffer after the buffer is initialized.
+Let *L* be the length of the value that is stored. The buffer must have been
+initialized to a value of length less than *L* - 1.
 
 **Tools:** Tool A
 
